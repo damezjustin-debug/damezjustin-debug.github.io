@@ -1,0 +1,18 @@
+#launcher{position:fixed;inset:0;z-index:100;display:flex;flex-direction:column;overflow:auto}
+.launcher-bg{position:absolute;inset:0;background:linear-gradient(180deg,#0b1e0b 0%,#132a13 35%,#2a4a1a 70%,#5a8a2a 100%);z-index:-1}
+.launcher-bg::after{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px);background-size:32px 32px;mask-image:linear-gradient(180deg,transparent,black 30%,black 70%,transparent)}
+.launcher-card{max-width:780px;width:100%;margin:auto;padding:24px}
+.launcher-top{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.launcher-logo{font-weight:900;font-size:28px;letter-spacing:3px}.launcher-logo span{color:#7CFC00}
+.launcher-ver{font-size:12px;background:rgba(0,0,0,.45);padding:8px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+.launcher-hero{margin:22px 0;background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:22px;backdrop-filter:blur(10px)}
+.hero-title{font-size:26px;font-weight:900;line-height:1.25}.hero-sub{font-size:13px;opacity:.85;line-height:1.6;margin-top:10px}
+.hero-stats{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;margin-top:16px}.hero-stats div{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:10px;text-align:center}.hero-stats b{display:block;font-size:18px}.hero-stats span{font-size:11px;opacity:.7}
+.feature-list{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}.feature-list span{background:rgba(124,252,0,.15);border:1px solid rgba(124,252,0,.4);padding:4px 8px;border-radius:999px;font-size:11px}
+.launcher-controls{background:rgba(0,0,0,.55);border:1px solid rgba(255,255,255,.15);border-radius:18px;padding:18px;backdrop-filter:blur(10px)}
+.launcher-controls label{font-size:12px;font-weight:700;display:block;margin:10px 0 6px}
+.launcher-controls input:not([type=checkbox]),.launcher-controls select{width:100%;padding:12px 14px;border-radius:10px;border:1px solid rgba(255,255,255,.25);background:#111;color:white;font-size:14px}
+.launcher-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:10px}.check{font-weight:600!important;display:flex!important;align-items:center;gap:8px;margin:0!important}.check input{width:16px;height:16px;accent-color:#7CFC00}
+#btn-launch{width:100%;margin-top:16px;background:#7CFC00;color:#0a1a00;border:none;font-weight:900;font-size:18px;padding:16px;border-radius:999px;cursor:pointer}
+#launch-progress{margin-top:14px}.progress-bar{height:10px;background:#222;border-radius:999px;overflow:hidden}#progress-fill{height:100%;width:0%;background:#7CFC00;transition:width .2s}#progress-text{font-size:12px;margin-top:6px;opacity:.85}
+.launcher-note{font-size:11px;opacity:.6;line-height:1.5;margin-top:12px}.launcher-footer{text-align:center;font-size:11px;opacity:.6;padding:12px}
