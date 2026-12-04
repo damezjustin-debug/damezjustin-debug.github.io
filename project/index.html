@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BGCOOK @ lamodel-v1 - Universal Background Remover</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="logo">BGCOOK <span>@ lamodel-v1</span></div>
+  <div class="badge">MODEL KITA 30MB - 30M PARAM - 1M PELATIHAN • 1792 Prototipe • Tanpa Model Orang Lain</div>
+  <p class="sub">Body • Face • Logo • Anime • Cartoon • Object • Animal — Model BGCOOK kita sendiri, tanpa model-luar / model-luar / model orang lain.</p>
+</header>
+
+<main>
+  <section class="card" id="uploadCard">
+    <div id="dropZone" class="drop">
+      <div class="drop-icon">🖼️</div>
+      <p><b>Drop gambar di sini</b> atau klik untuk pilih</p>
+      <small>JPG • PNG • WEBP • max 10MB</small>
+      <input type="file" id="fileInput" accept="image/*" hidden>
+    </div>
+    <div class="row">
+      <label>Kategori:
+        <select id="category">
+          <option value="auto">Auto (Universal)</option>
+          <option value="human_body">Human Body</option>
+          <option value="human_face">Human Face</option>
+          <option value="logo">Logo</option>
+          <option value="anime">Anime</option>
+          <option value="cartoon">Cartoon</option>
+          <option value="object">Object</option>
+          <option value="animal">Animal</option>
+        </select>
+      </label>
+      <button id="processBtn" disabled>HAPUS BACKGROUND</button>
+    </div>
+    <div id="modelStatus" class="status">Model kita 30MB: belum di-load — klik proses untuk load model BGCOOK kita (lokal)</div>
+    <div class="progress-wrap" id="progressWrap" style="display:none">
+      <div class="progress-label"><span id="progressText">Loading...</span><span id="progressPct">0%</span></div>
+      <div class="bar"><div id="progressBar"></div></div>
+    </div>
+  </section>
+
+  <section class="grid">
+    <div class="card">
+      <h3>Original</h3>
+      <div class="preview"><img id="origImg" alt="Original"></div>
+      <p id="origInfo" class="muted">Belum ada gambar</p>
+    </div>
+    <div class="card">
+      <h3>Hasil — Transparan</h3>
+      <div class="preview checker"><img id="resultImg" alt="Hasil"></div>
+      <div class="row">
+        <button id="downloadBtn" disabled>⬇ Download PNG Transparan</button>
+        <button id="compareBtn" disabled>Toggle Before/After</button>
+      </div>
+      <p id="resultInfo" class="muted">Hasil akan muncul di sini</p>
+    </div>
+  </section>
+
+  <section class="card model-info">
+    <h3>Model Info — bgcook@lamodel-v1</h3>
+    <pre id="modelInfo">Loading...</pre>
+    <p class="muted">Model kita: prototipe di <b>model/wasm/model@bgcook.js</b> (30.000.000 parameter, 30M param, 1M pelatihan). Loader di <b>model/loader@model.js</b>. Tanpa download, tanpa model orang lain. Checksum: 24178ddb0b1db04d</p>
+  </section>
+</main>
+
+<script type="module" src="script.js"></script>
+</body>
+</html>
